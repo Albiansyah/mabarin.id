@@ -1,0 +1,14 @@
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0A0A0F; /* sama dengan warna bg dark Mabarin.id */
+  overflow-x: hidden;
+}
